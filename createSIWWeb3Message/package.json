@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@babel/runtime": "^7.18.3",
+    "@babel/runtime": "^7.28.4",
     "@web3auth/sign-in-with-web3": "^1.0.0"
   }
 }
