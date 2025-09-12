@@ -28,14 +28,14 @@
     "nuke": "shx rm -rf node_modules package.lock"
   },
   "dependencies": {
-    "@babel/runtime": "^7.18.3",
+    "@babel/runtime": "^7.28.4",
     "@web3auth/sign-in-with-web3": "^1.0.0",
     "query-string": "^7.1.1",
     "react": "^17.0.0",
     "react-dom": "^17.0.0",
     "sweetalert2": "^11.4.12",
     "url": "^0.11.0",
-    "web3": "^1.7.3"
+    "web3": "^4.16.0"
   },
   "devDependencies": {
     "@types/eslint": "^8.2.2",
